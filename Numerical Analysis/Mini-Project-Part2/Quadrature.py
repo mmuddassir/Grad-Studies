@@ -258,13 +258,7 @@ def time_convergence_reference(
     tf=1.0,
     mu=1.0
 ):
-    """
-    Temporal convergence against a reference with a much smaller dt on a fixed
-    fine grid. tf / dt must be an integer for every dt (solve_pde checks this).
-    dt_ref cannot be made tiny: the quadrature error per step is ~h^2/dt and
-    it accumulates over tf/dt steps (total ~h^2/dt^2), so h must stay well
-    below dt. Also sinh(2/sqrt(dt)) overflows for very small dt.
-    """
+    
 
     x = np.linspace(-1, 1, n + 1)
     u_init = np.cos((np.pi / 2) * x)

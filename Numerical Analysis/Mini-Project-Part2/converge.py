@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 
 import Assignment2 as fd                    # finite-difference solver
 import greenfuncsolver as gf                # Green's-function solver
-import compare_solvers                      # importing it patches gf.build_matrix with the fast vectorised version
+import compare_solvers                      
 
 mu, tf = 3.0, 10.0
 u_fn = lambda x: 0.5 * np.cos(np.pi * x / 2)
