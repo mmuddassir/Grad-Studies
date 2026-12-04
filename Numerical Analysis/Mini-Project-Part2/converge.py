@@ -63,7 +63,7 @@ if __name__ == "__main__":
     ax[2].set_xticks(h2); ax[2].set_xticklabels([sci(v) for v in h2], rotation=35)
     ax[2].minorticks_off(); ax[2].invert_xaxis()
     ax[2].set_xlabel(r"$\Delta x^2$  (refinement $\rightarrow$)"); ax[2].set_ylabel(r"$D\,\Delta t^2/h^2$")
-    ax[2].set_title(r"Collapse: $D\approx C\,h^2/\Delta t^2$"); ax[2].grid(True, alpha=0.4); ax[2].legend(fontsize=8)
+    ax[2].set_title(r"$D\approx C\,h^2/\Delta t^2$"); ax[2].grid(True, alpha=0.4); ax[2].legend(fontsize=8)
 
     fig.savefig(r"Numerical Analysis\Mini-Project-Part2\fig_convergence_fixed_dt_grid.pdf", dpi=150)
     plt.show()
